@@ -1,7 +1,7 @@
 ## Demo video: https://youtu.be/Z9d7zATXq-A
 
 # Sliding Puzzle Game
-# CISC 121 Final Project, Jennifer Novo, Queen's University
+CISC 121 Final Project, Jennifer Novo, Queen's University
 ## Description:
 An interactive sliding tile puzzle built in Python with Gradio. Players can upload their own photo, which is cropped, cut into tiles, and shuffled. They then slide the tiles back into place by clicking them. If no photo is uploaded, the app uses a sky-and-clouds picture that I drew with code.
 
